@@ -13,9 +13,12 @@
     "hide-properties",
     "proto-sinaitic",
     "proto",
-    "font-general",
     "font-phoenician",
-    "code"
+    "code",
+    "font-serif",
+    "font-size",
+    "font-general",
+    "font-mono"
   ],
   "textFontFamily": "Noto Sans",
   "interfaceFontFamily": "Noto Sans",
