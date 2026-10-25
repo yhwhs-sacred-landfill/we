@@ -1,7 +1,5 @@
 
-[Pro opinion in mid-chat context](https://chatgpt.com/c/6adda0bb-42a4-83ea-a88f-c00c9b90c87f)
-
-[Pro opinion in new-chat context](https://chatgpt.com/c/6addcac4-5f34-83e9-a912-b2d3b8e103c9)
+[Serious Assessment of Opportunity.](https://chatgpt.com/c/6adda0bb-42a4-83ea-a88f-c00c9b90c87f)
 
 ---
 
