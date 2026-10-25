@@ -1,4 +1,7 @@
-## Links
+```table-of-contents
+```
+
+## Links only
 
 
 | Thread                                                                                                                                                                                                                                                                                                                                                                                                                                  |
