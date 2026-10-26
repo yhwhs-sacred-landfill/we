@@ -10,14 +10,9 @@
 
 ## Todo
 
-### In The Next Two Hours
-
-- [ ] Paint the world: Ask gpt for all the places people talk about bible stuff.
-- [ ] Paint the world: Write a Post-It™ for the masses and Post-It.™
-
 ### W||K
 
-- [ ] **Customers:** Where else except Reddit? Do research with gpt into all the places online that contain the most activity of people talking about bible stuff and religion stuff. Looking for the modern equivalent of what used to be the thousands of php/bb forums all over the internet. Reddit is clearly a big one. What are the other ones, ranked roughly by community size and daily activity?
+- [ ] **Customers:** Facebook, Instagram, Youtube, Reddit.
 
 - [ ] **Costs:** Be A Cheap Bastard. Do research with gpt into all the niche publishers (e.g., cheap chinese printers, bible printers, non-profits with subsidized bible printing ability who we might be able to partner with in order to cut down on printing costs.)
 
