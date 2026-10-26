@@ -12,7 +12,7 @@
 
 ### W||K
 
-- [ ] **Customers:** Facebook, Instagram, Youtube, Reddit.
+- [ ] **Customers:** Facebook, Instagram.
 
 - [ ] **Costs:** Be A Cheap Bastard. Do research with gpt into all the niche publishers (e.g., cheap chinese printers, bible printers, non-profits with subsidized bible printing ability who we might be able to partner with in order to cut down on printing costs.)
 
