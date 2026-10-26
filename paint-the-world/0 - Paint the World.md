@@ -37,8 +37,9 @@ Just google We The Nameless Genesis. It's that.
 
 ### Post 2
 
+*** Reposting this after writing it for a similar thread just now, had no idea how many "I want to read the bible but I can't" posts there are on here. It's like thousands.
 
-I'm not super religious in the usual sense but I found this bible like two days ago on kindle and it's the wildest time I've ever had with a book.
+Ok so, I'm not super religious in the usual sense but I found this bible like two days ago on kindle and it's the wildest time I've ever had with a book.
 
 It's literally just genesis one verse at a time plus some stuff below each verse that feels kinda like director's commentary, or that old show mystery science theater where they'd show movies and have some robots in the front row of the movie theater sort of heckling and making comments while you watch.
 
