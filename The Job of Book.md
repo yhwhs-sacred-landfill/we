@@ -12,7 +12,6 @@
 
 ### In The Next Two Hours
 
-- [ ] Paint the world: Write a Post-It™ for the Redditors and Post-It.™
 - [ ] Paint the world: Ask gpt for all the places people talk about bible stuff.
 - [ ] Paint the world: Write a Post-It™ for the masses and Post-It.™
 
