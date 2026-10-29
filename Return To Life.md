@@ -1,16 +1,5 @@
 
-
-<span style="line-height: 1em;"><span style="font-size: 4.44em">LꞀ </span> </span> <span style="line-height: 1em"><span style="font-size: 3.33em">𓅬𓇳</span> </span>
-
----
-
-> _Real work begins where the job description stops making sense._
-
----
-
-## Todo
-
-### Preparation for the Return to Life
+## Preparation for the Return to Life
 
 - [ ] Reddit set-up for the return to life: Have Dot log in as 
 anarcho-fapitalism and leave all the porn groups and generic groups 
@@ -67,7 +56,8 @@ your Instagram are set so that people can't see who you're following,
 liking, viewing, or what you're commenting on certain places if that's 
 possible.
 
-### Return to Life
+
+## Return to Life
 
 - [ ] Return to Life (Facebook): Start looking for bible groups on facebook, make sure nobody outside can see your posts, or if possible, your membership, and start posting calm short messages about We.
 
