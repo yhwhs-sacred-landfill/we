@@ -25,5 +25,6 @@
   "monospaceFontFamily": "Noto Sans Mono",
   "baseFontSize": 16,
   "baseFontSizeAction": true,
-  "nativeMenus": false
+  "nativeMenus": false,
+  "showRibbon": true
 }
